@@ -76,24 +76,6 @@ Mean final grade by study-time category:
 
 These are descriptive results from this dataset. They do not establish that a factor causes a change in student grades.
 
-## 7. Project Structure
-```text
-Student_Performance_EDA/
-├── README.md
-├── requirements.txt
-├── data/
-│   ├── README.md
-│   ├── raw/
-│   │   └── student-mat.csv       # Download separately from UCI
-│   └── processed/
-├── notebooks/
-│   └── student_performance_eda.ipynb
-├── reports/
-│   └── EDA_Findings_Report.docx
-├── presentation/
-│   └── Student_Performance_EDA.pptx
-└── visualizations/
-```
 
 ## 8. How to Run the Project
 1. Install Python 3.
