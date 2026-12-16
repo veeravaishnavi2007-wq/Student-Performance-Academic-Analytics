@@ -77,7 +77,7 @@ Mean final grade by study-time category:
 These are descriptive results from this dataset. They do not establish that a factor causes a change in student grades.
 
 
-## 8. How to Run the Project
+## 7. How to Run the Project
 1. Install Python 3.
 2. Download the dataset and place `student-mat.csv` in `data/raw/`.
 3. Install dependencies:
@@ -94,13 +94,13 @@ jupyter notebook notebooks/student_performance_eda.ipynb
 
 5. Run the notebook cells from top to bottom.
 
-## 9. Limitations
+## 8. Limitations
 - The analysis is based on a historical dataset from two Portuguese secondary schools and may not represent other schools or current student populations.
 - The analysis is observational; correlation does not imply causation.
 - `G1` and `G2` are earlier grades and are strongly related to `G3`. They would not be suitable as predictors for an early intervention made before those assessments are available.
 - IQR outlier flags indicate values for review; they do not automatically mean that records are incorrect.
 - This project is an EDA study and does not claim to be a validated prediction or student-ranking system.
 
-## 10. Reference
+## 9. Reference
 Cortez, P. (2008). *Student Performance* [Dataset]. UCI Machine Learning Repository.  
 https://archive.ics.uci.edu/dataset/320/student+performance
